@@ -24,11 +24,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "gato";
-  version = "0.1.3-1676";
+  version = "0.1.3-1694";
 
   src = fetchurl {
     url = "https://releases.gato-chainstarters.com/gato-${finalAttrs.version}-linux-x86_64.tar.gz";
-    hash = "sha256-zoz6kQAS8O1MSc5jgK+5wr1zOQhegDkC1MVkleW7krs=";
+    hash = "sha256-ofaQab0npmfqY472o+6q+fnTZVcM7RRplcbGCckYcZA=";
   };
 
   nativeBuildInputs = [
