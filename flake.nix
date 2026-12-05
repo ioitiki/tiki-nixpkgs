@@ -37,6 +37,7 @@
         gato = final.callPackage ./packages/gato/package.nix { };
         herdr = final.callPackage ./packages/herdr/package.nix { };
         infinity-code = final.callPackage ./packages/infinity-code/package.nix { };
+        jlcone = final.callPackage ./packages/jlcone/package.nix { };
         tradingagents = final.callPackage ./packages/tradingagents/package.nix { };
         warp-oss = final.callPackage ./packages/warp/package.nix { };
         zed-editor = final.callPackage ./packages/zed-editor/package.nix { };
@@ -97,6 +98,7 @@
         // lib.optionalAttrs isX86Linux {
           inherit (pkgs)
             gato
+            jlcone
             warp-oss
             openshell
             thinkorswim

@@ -140,3 +140,17 @@ On first launch, the wrapper seeds `~/.infinity/providers.json` (`infinity-provi
 and `~/.infinity/rap.json` (`sandbox-local`) if they do not exist yet, and puts
 `ripgrep`, `git`, `jj` (`jujutsu`), and `bwrap` (`bubblewrap` on Linux) on `PATH`.
 Run `./packages/infinity-code/update.sh` to update to the latest upstream commit.
+
+## JLCONE desktop (x86-64 Linux)
+
+The `jlcone` package wraps the official JLCONE AppImage from
+`https://rs.jlcone.com/static/APP/app_version/`:
+
+```bash
+./packages/jlcone/update.sh
+nix build .#jlcone --accept-flake-config
+nix run .#jlcone --accept-flake-config
+```
+
+Run `./packages/jlcone/update.sh` to read `latest-linux.yml`, verify the
+AppImage's SHA-512 hash, update `package.nix`, and build it.
