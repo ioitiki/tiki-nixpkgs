@@ -38,6 +38,7 @@
         herdr = final.callPackage ./packages/herdr/package.nix { };
         infinity-code = final.callPackage ./packages/infinity-code/package.nix { };
         jlcone = final.callPackage ./packages/jlcone/package.nix { };
+        magnitude = final.callPackage ./packages/magnitude/package.nix { };
         tradingagents = final.callPackage ./packages/tradingagents/package.nix { };
         warp-oss = final.callPackage ./packages/warp/package.nix { };
         zed-editor = final.callPackage ./packages/zed-editor/package.nix { };
@@ -89,6 +90,7 @@
             codex
             qwen-code
             ib-tws
+            magnitude
             orca-ide
             zkool
             ;

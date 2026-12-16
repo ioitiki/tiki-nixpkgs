@@ -154,3 +154,23 @@ nix run .#jlcone --accept-flake-config
 
 Run `./packages/jlcone/update.sh` to read `latest-linux.yml`, verify the
 AppImage's SHA-512 hash, update `package.nix`, and build it.
+
+## Magnitude desktop & CLI (Linux)
+
+The `magnitude` package provides the [Magnitude](https://magnitude.dev) desktop
+app (`magnitude-desktop`), CLI (`magnitude`), and bundled inference engine
+(`magnitude-inference`) for x86-64 and ARM64 Linux:
+
+```bash
+./packages/magnitude/update.sh
+nix build .#magnitude --accept-flake-config
+nix run .#magnitude --accept-flake-config
+```
+
+The package bundles the release's inference engine with GPU driver
+(`/run/opengl-driver/lib`), Vulkan, and NVRTC runpaths so CUDA and Vulkan
+acceleration work on NixOS, replaces `desktop-host.node`'s Linux
+package-manager lock check with a NixOS shim, and disables apt/polkit
+self-updates so Nix manages the installed version. Run
+`./packages/magnitude/update.sh` to verify the latest release manifest and
+artifacts, update `package.nix`, and build it.
